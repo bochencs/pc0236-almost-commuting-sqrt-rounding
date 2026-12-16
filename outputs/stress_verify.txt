@@ -1,0 +1,11 @@
+60-digit compressed / full pair commutator: 1.0
+60-digit compressed / full pair commutator: 1.0
+60-digit compressed / full pair commutator: 1.0
+Exact symbolic branch and Pauli boundary identities: PASS
+Total-sum bound: two triples, extra commuting edge, three scales: PASS
+60-digit compressed / full pair commutator: 1.0
+60-digit compressed / full pair commutator: 1.0
+60-digit compressed / full pair commutator: 1.0
+{'cycle': 1000, 'tiny': 1882, 'pinch': 8823, 'direct': 4982, 'erase': 10139, 'star': 1000, 'groups': 1000, 'skew': 1000, 'degenerate': 1000, 'dense': 1000}
+{'angle': 0.9999999228803134, 'site': 0.6580370064762466, 'outside': 1.0000001314386233, 'exception': 0.6773374638339265, 'residual': 1.2706407692810172e-16, 'term': 0.4894251580697035, 'sum_triangle': 0.32901850323812315, 'sum_direct': 0.18528601646611692, 'weak': 1.0000000000000009}
+6000 Hamiltonians: PASS
